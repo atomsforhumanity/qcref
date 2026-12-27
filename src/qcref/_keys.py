@@ -22,6 +22,7 @@ __all__ = [
     "BOLTZMANN_CONSTANT",
     "HARTREE_TO_EV",
     "EV_TO_HARTREE",
+    "codata2014",
     "codata2022",
 ]
 
@@ -35,6 +36,7 @@ HARTREE_TO_KCAL_PER_MOL: Value
 BOLTZMANN_CONSTANT: Value
 HARTREE_TO_EV: Value
 EV_TO_HARTREE: Value
+codata2014: CodataCollection
 codata2022: CodataCollection
 
 
@@ -48,6 +50,7 @@ class ConstantKeys:
     BOLTZMANN_CONSTANT: Value
     HARTREE_TO_EV: Value
     EV_TO_HARTREE: Value
+    codata2014: CodataCollection
     codata2022: CodataCollection
 
 
