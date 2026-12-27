@@ -55,3 +55,28 @@ def test_literal_constant_uses_row_source():
 
 def test_constants_show():
     constants.show()
+
+
+def test_codata2014_archive_release():
+    old = codata[2014]
+    assert constants.codata2014 is old
+    assert len(old) == 335
+    modern = codata[2022]
+    assert len(modern) == 355
+    assert len(set(old) & set(modern)) == 306
+    assert phys is codata[max(codata)]
+    assert old.BOHR_RADIUS == 0.52917721067e-10
+    assert old.BOHR_RADIUS.uncertainty == 1.2e-20
+    assert old.BOHR_RADIUS.unit == "m"
+    assert old.BOHR_RADIUS.source == (
+        "CODATA 2014: "
+        "https://physics.nist.gov/cuu/Constants/ArchiveASCII/allascii_2014.txt"
+    )
+    assert old.SPEED_OF_LIGHT_IN_VACUUM == 299792458.0
+    assert old.SPEED_OF_LIGHT_IN_VACUUM.uncertainty == 0.0
+    silicon = old["LATTICE_SPACING_OF_SILICON_220"]
+    assert silicon is old.by_name("{220} lattice spacing of silicon")
+    assert silicon == 192.0155714e-12
+    assert silicon.uncertainty == 0.0000032e-12
+    assert silicon.unit == "m"
+    assert "LATTICE_SPACING_OF_SILICON_220" not in modern
