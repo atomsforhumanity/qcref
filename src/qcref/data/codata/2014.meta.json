@@ -1,0 +1,5 @@
+{
+  "source": "CODATA 2014: https://physics.nist.gov/cuu/Constants/ArchiveASCII/allascii_2014.txt",
+  "citation": "CODATA 2014 recommended values of the fundamental physical constants, NIST archived complete listing.",
+  "notes": "Values and uncertainties are as printed by NIST, including digit-group spaces and '...' for truncated exact values. '(exact)' uncertainties load as 0.0. The source quantity '{220} lattice spacing of silicon' uses key LATTICE_SPACING_OF_SILICON_220 to satisfy the key schema."
+}
